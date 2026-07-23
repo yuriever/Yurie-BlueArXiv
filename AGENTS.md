@@ -37,7 +37,7 @@ This paclet has three working zones: product code, human-maintained material, an
 * Match existing Wolfram formatting; public symbols use lower camel case.
 * Keep fixtures stable; update `Source/` only when shared examples or human-maintained tests need new input data.
 
-## Repository convention
+## Convention
 
 * Naming
     * Prefer singular forms for section headings and directory names.
@@ -46,7 +46,6 @@ This paclet has three working zones: product code, human-maintained material, an
     * Use `*` for unordered list markers.
     * Use four spaces for nested indentation.
     * In prose, do not hard-wrap sentences to fit a fixed width.
-    * Write inline math with `$...$` and display with `\begin{...}...\end{...}`.
     * When documenting commands, use `<...>` for required arguments and `[...]` for optional.
 
 * Wolfram
