@@ -1,5 +1,7 @@
 # macOS system files
 .DS_Store
+/.obsidian/
+/.trash/
 
 # VSCode settings
 .vscode/
