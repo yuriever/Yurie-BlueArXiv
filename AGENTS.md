@@ -33,7 +33,7 @@
 ## Convention
 
 * LaTeX
-    * Prefer `pdfLaTeX` with `-synctex=1 -output-directory=.aux`.
+    * Prefer `latexmk` for its default configuration.
 
 * Wolfram
     * Prefer file-based execution with `WolframKernel -script <file.wl>`.
